@@ -1,0 +1,14 @@
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\bin\Debug\net8.0\PersonProjeÇalışması.exe
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\bin\Debug\net8.0\PersonProjeÇalışması.deps.json
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\bin\Debug\net8.0\PersonProjeÇalışması.runtimeconfig.json
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\bin\Debug\net8.0\PersonProjeÇalışması.dll
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\bin\Debug\net8.0\PersonProjeÇalışması.pdb
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\obj\Debug\net8.0\PersonProjeÇalışması.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\obj\Debug\net8.0\PersonProjeÇalışması.AssemblyInfoInputs.cache
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\obj\Debug\net8.0\PersonProjeÇalışması.AssemblyInfo.cs
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\obj\Debug\net8.0\PersonProjeÇalışması.csproj.CoreCompileInputs.cache
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\obj\Debug\net8.0\PersonProjeÇalışması.dll
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\obj\Debug\net8.0\refint\PersonProjeÇalışması.dll
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\obj\Debug\net8.0\PersonProjeÇalışması.pdb
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\obj\Debug\net8.0\PersonProjeÇalışması.genruntimeconfig.cache
+C:\Users\mert\Desktop\OOP\PersonProjeÇalışması\PersonProjeÇalışması\obj\Debug\net8.0\ref\PersonProjeÇalışması.dll
